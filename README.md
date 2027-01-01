@@ -15,6 +15,8 @@
 - **Чем помогает:** план опирается на данные, а не на догадки.
 - **Что после:** [Стратегия и сценарии](https://github.com/qwwiwi/content-strategy).
 
+Данные для разведки даёт [Loore](https://loore.ai): он находит сильные ролики, расшифровывает речь и показывает цифры. Выводы и сценарий готовит агент. [Какую роль Loore занимает в схеме](https://github.com/qwwiwi/content-strategy/blob/main/SYSTEM.md#loore-разведка-и-данные).
+
 Вся схема и список репозиториев: [карта системы](https://github.com/qwwiwi/content-strategy/blob/main/SYSTEM.md).
 
 ## Что внутри
